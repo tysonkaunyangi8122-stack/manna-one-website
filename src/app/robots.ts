@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const siteUrl = "https://manna-one.vercel.app";
+const siteUrl = "https://mannaone.vercel.app";
 
 export default function robots(): MetadataRoute.Robots {
   return {

@@ -44,8 +44,8 @@ const contactLinks = [
   },
   {
     label: "Website",
-    value: "manna-one.vercel.app",
-    href: "https://manna-one.vercel.app",
+    value: "mannaone.vercel.app",
+    href: "https://mannaone.vercel.app",
     icon: Globe2,
   },
 ];

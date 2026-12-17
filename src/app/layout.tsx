@@ -14,7 +14,7 @@ const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://manna-one.vercel.app";
+const siteUrl = "https://mannaone.vercel.app";
 const siteName = "MANNA ONE";
 const siteTitle = "MANNA ONE | Digital Systems and Solutions";
 const siteDescription =
