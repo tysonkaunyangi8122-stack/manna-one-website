@@ -22,6 +22,11 @@ const siteDescription =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+
+  verification: {
+  google: "LmhufxVxjTek9reozGWVOtcRJs3XBFeVpxSilUQpTOk",
+},
+
   title: {
     default: siteTitle,
     template: "%s | MANNA ONE",
